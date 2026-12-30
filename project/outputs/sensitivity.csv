@@ -1,0 +1,7 @@
+analysis,n_control,n_new_screen,control,new_screen,diff,low,high,p_value
+"Raw rows, no cleaning and no 7-day window",2160,2164,0.465278,0.503697,0.038419,,,
+Planned analysis,2000,2000,0.400000,0.450000,0.050000,0.019362,0.080506,0.001382
+Keep users seen in both arms (first arm),2006,2008,0.400798,0.449203,0.048406,0.017820,0.078863,0.001923
+Include users who were not eligible,2121,2112,0.412541,0.458807,0.046266,0.016392,0.076024,0.002402
+Only users who saw their assigned screen,1941,1914,0.408037,0.458725,0.050688,0.019403,0.081837,0.001496
+14-day window instead of 7,2000,2000,0.444000,0.488000,0.044000,0.013082,0.074799,0.005283

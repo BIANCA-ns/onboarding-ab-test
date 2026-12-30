@@ -1,0 +1,31 @@
+{
+  "decision": "Investigate before launch",
+  "lift": 0.125,
+  "lift_low": 0.046523391961102556,
+  "lift_high": 0.20936140531777148,
+  "randomized_control": 2127,
+  "randomized_new": 2120,
+  "srm_p": 0.9144613292841759,
+  "days_enrolled": 28,
+  "detectable_effect": 0.04380000000000002,
+  "crash_users_needed": 3077,
+  "peeking_false_alarm": 0.27235,
+  "single_look_false_alarm": 0.04995,
+  "days_significant": 27,
+  "first_significant_day": 2,
+  "weekly_slope": -0.023303801148088953,
+  "weekly_trend_p": 0.09036525852540915,
+  "crash_platform_gap_p": 0.03877944205000898,
+  "exposure": {
+    "control": {
+      "assigned screen": 1941,
+      "no screen logged": 59
+    },
+    "new_screen": {
+      "assigned screen": 1914,
+      "no screen logged": 66,
+      "wrong screen": 20
+    }
+  },
+  "last_window_closes": "2026-10-18"
+}

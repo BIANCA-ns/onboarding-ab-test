@@ -1,0 +1,12 @@
+check,count
+Assignment rows received,4324
+Repeated assignment rows removed (kept the first),63
+Randomized users,4247
+"Users found in both arms, excluded",14
+"Users not eligible at assignment, excluded",233
+Users in the analysis,4000
+Event rows received,33002
+Repeated event rows removed,420
+"Event rows from users outside the test, ignored",150
+"Event rows with a US-style timestamp, parsed",889
+"Event rows without a platform, filled from the user",401
